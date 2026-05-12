@@ -11,7 +11,7 @@ namespace KatmanliMimari_NtierDesign.TypeLayer_Tekrar
 
         public static string Dont_Choose_From_List = "LİSTEDEN SEÇİM YAPMADINIZ...";
 
-        public static string Info = "İ Akademi A.Ş - Telefon No:+90 232 547 45 26";
+        public static string Info = "Şirket Adınız - Telefon No:+90 111 111 11 11";
 
       
         public static string CRUD_Message(string TableName, bool SuccessOrFailure, string CRUD)

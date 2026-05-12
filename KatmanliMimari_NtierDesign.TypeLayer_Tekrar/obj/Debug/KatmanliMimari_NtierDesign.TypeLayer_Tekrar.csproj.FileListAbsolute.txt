@@ -1,0 +1,6 @@
+C:\Users\alica\Desktop\git huba yüklenenler\Stock-Management-Desktop\KatmanliMimari_NtierDesign.TypeLayer_Tekrar\bin\Debug\KatmanliMimari_NtierDesign.TypeLayer_Tekrar.dll
+C:\Users\alica\Desktop\git huba yüklenenler\Stock-Management-Desktop\KatmanliMimari_NtierDesign.TypeLayer_Tekrar\bin\Debug\KatmanliMimari_NtierDesign.TypeLayer_Tekrar.pdb
+C:\Users\alica\Desktop\git huba yüklenenler\Stock-Management-Desktop\KatmanliMimari_NtierDesign.TypeLayer_Tekrar\obj\Debug\KatmanliMimari_NtierDesign.TypeLayer_Tekrar.csproj.AssemblyReference.cache
+C:\Users\alica\Desktop\git huba yüklenenler\Stock-Management-Desktop\KatmanliMimari_NtierDesign.TypeLayer_Tekrar\obj\Debug\KatmanliMimari_NtierDesign.TypeLayer_Tekrar.csproj.CoreCompileInputs.cache
+C:\Users\alica\Desktop\git huba yüklenenler\Stock-Management-Desktop\KatmanliMimari_NtierDesign.TypeLayer_Tekrar\obj\Debug\KatmanliMimari_NtierDesign.TypeLayer_Tekrar.dll
+C:\Users\alica\Desktop\git huba yüklenenler\Stock-Management-Desktop\KatmanliMimari_NtierDesign.TypeLayer_Tekrar\obj\Debug\KatmanliMimari_NtierDesign.TypeLayer_Tekrar.pdb
