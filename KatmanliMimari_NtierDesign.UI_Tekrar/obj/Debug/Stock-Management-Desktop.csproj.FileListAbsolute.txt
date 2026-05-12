@@ -1,0 +1,61 @@
+C:\Users\alica\source\repos\KatmanliMimari_NtierDesign_Tekrar\KatmanliMimari_NtierDesign.UI_Tekrar\bin\Debug\KatmanliMimari_NtierDesign.UI_Tekrar.exe.config
+C:\Users\alica\source\repos\KatmanliMimari_NtierDesign_Tekrar\KatmanliMimari_NtierDesign.UI_Tekrar\bin\Debug\KatmanliMimari_NtierDesign.UI_Tekrar.exe
+C:\Users\alica\source\repos\KatmanliMimari_NtierDesign_Tekrar\KatmanliMimari_NtierDesign.UI_Tekrar\bin\Debug\KatmanliMimari_NtierDesign.UI_Tekrar.pdb
+C:\Users\alica\source\repos\KatmanliMimari_NtierDesign_Tekrar\KatmanliMimari_NtierDesign.UI_Tekrar\obj\Debug\KatmanliMimari_NtierDesign.UI_Tekrar.csproj.AssemblyReference.cache
+C:\Users\alica\source\repos\KatmanliMimari_NtierDesign_Tekrar\KatmanliMimari_NtierDesign.UI_Tekrar\obj\Debug\KatmanliMimari_NtierDesign.UI_Tekrar.Forms.FrmMenus.resources
+C:\Users\alica\source\repos\KatmanliMimari_NtierDesign_Tekrar\KatmanliMimari_NtierDesign.UI_Tekrar\obj\Debug\KatmanliMimari_NtierDesign.UI_Tekrar.Properties.Resources.resources
+C:\Users\alica\source\repos\KatmanliMimari_NtierDesign_Tekrar\KatmanliMimari_NtierDesign.UI_Tekrar\obj\Debug\KatmanliMimari_NtierDesign.UI_Tekrar.csproj.GenerateResource.cache
+C:\Users\alica\source\repos\KatmanliMimari_NtierDesign_Tekrar\KatmanliMimari_NtierDesign.UI_Tekrar\obj\Debug\KatmanliMimari_NtierDesign.UI_Tekrar.csproj.CoreCompileInputs.cache
+C:\Users\alica\source\repos\KatmanliMimari_NtierDesign_Tekrar\KatmanliMimari_NtierDesign.UI_Tekrar\obj\Debug\KatmanliMimari_NtierDesign.UI_Tekrar.exe
+C:\Users\alica\source\repos\KatmanliMimari_NtierDesign_Tekrar\KatmanliMimari_NtierDesign.UI_Tekrar\obj\Debug\KatmanliMimari_NtierDesign.UI_Tekrar.pdb
+C:\Users\alica\source\repos\KatmanliMimari_NtierDesign_Tekrar\KatmanliMimari_NtierDesign.UI_Tekrar\obj\Debug\KatmanliMimari_NtierDesign.UI_Tekrar.Forms.Category.FrmCategoryCreate.resources
+C:\Users\alica\source\repos\KatmanliMimari_NtierDesign_Tekrar\KatmanliMimari_NtierDesign.UI_Tekrar\bin\Debug\KatmanliMimari_NtierDesign.BusinessLayer_Tekrar.dll
+C:\Users\alica\source\repos\KatmanliMimari_NtierDesign_Tekrar\KatmanliMimari_NtierDesign.UI_Tekrar\bin\Debug\KatmanliMimari_NtierDesign.BusinessLayer_Tekrar.pdb
+C:\Users\alica\source\repos\KatmanliMimari_NtierDesign_Tekrar\KatmanliMimari_NtierDesign.UI_Tekrar\obj\Debug\Katmanli.5665D9FB.Up2Date
+C:\Users\alica\source\repos\KatmanliMimari_NtierDesign_Tekrar\KatmanliMimari_NtierDesign.UI_Tekrar\obj\Debug\KatmanliMimari_NtierDesign.UI_Tekrar.Forms.Supplier.FrmSupplierCreate.resources
+C:\Users\alica\source\repos\KatmanliMimari_NtierDesign_Tekrar\KatmanliMimari_NtierDesign.UI_Tekrar\obj\Debug\KatmanliMimari_NtierDesign.UI_Tekrar.Forms.Product.FrmProductCreate.resources
+C:\Users\alica\source\repos\KatmanliMimari_NtierDesign_Tekrar\KatmanliMimari_NtierDesign.UI_Tekrar\obj\Debug\KatmanliMimari_NtierDesign.UI_Tekrar.Forms.Employee.FrmEmployeeCreate.resources
+C:\Users\alica\source\repos\KatmanliMimari_NtierDesign_Tekrar\KatmanliMimari_NtierDesign.UI_Tekrar\obj\Debug\KatmanliMimari_NtierDesign.UI_Tekrar.Forms.Order.FrmOrderCreate.resources
+C:\Users\alica\source\repos\KatmanliMimari_NtierDesign_Tekrar\KatmanliMimari_NtierDesign.UI_Tekrar\obj\Debug\KatmanliMimari_NtierDesign.UI_Tekrar.Forms.Category.FrmCategory_RUD.resources
+C:\Users\alica\source\repos\KatmanliMimari_NtierDesign_Tekrar\KatmanliMimari_NtierDesign.UI_Tekrar\obj\Debug\KatmanliMimari_NtierDesign.UI_Tekrar.Forms.Supplier.FrmSupplier_RUD.resources
+C:\Users\alica\source\repos\KatmanliMimari_NtierDesign_Tekrar\KatmanliMimari_NtierDesign.UI_Tekrar\obj\Debug\KatmanliMimari_NtierDesign.UI_Tekrar.Forms.Product.FrmProduct_RUD.resources
+C:\Users\alica\source\repos\KatmanliMimari_NtierDesign_Tekrar\KatmanliMimari_NtierDesign.UI_Tekrar\obj\Debug\KatmanliMimari_NtierDesign.UI_Tekrar.Forms.Product.FrmProductDetails.resources
+C:\Users\alica\source\repos\KatmanliMimari_NtierDesign_Tekrar\KatmanliMimari_NtierDesign.UI_Tekrar\bin\Debug\KatmanliMimari_NtierDesign.TypeLayer_Tekrar.dll
+C:\Users\alica\source\repos\KatmanliMimari_NtierDesign_Tekrar\KatmanliMimari_NtierDesign.UI_Tekrar\bin\Debug\KatmanliMimari_NtierDesign.TypeLayer_Tekrar.pdb
+C:\Users\alica\source\repos\KatmanliMimari_NtierDesign_Tekrar\KatmanliMimari_NtierDesign.UI_Tekrar\obj\Debug\KatmanliMimari_NtierDesign.UI_Tekrar.Forms.Employee.FrmEmployee_RUD.resources
+C:\Users\alica\source\repos\KatmanliMimari_NtierDesign_Tekrar\KatmanliMimari_NtierDesign.UI_Tekrar\obj\Debug\KatmanliMimari_NtierDesign.UI_Tekrar.Forms.Order.FrmOrder_RUD.resources
+C:\Users\alica\source\repos\KatmanliMimari_NtierDesign_Tekrar\KatmanliMimari_NtierDesign.UI_Tekrar\bin\Debug\Common_Project_Tekrar.dll
+C:\Users\alica\source\repos\KatmanliMimari_NtierDesign_Tekrar\KatmanliMimari_NtierDesign.UI_Tekrar\bin\Debug\Common_Project_Tekrar.pdb
+C:\Users\alica\source\repos\KatmanliMimari_NtierDesign_Tekrar\KatmanliMimari_NtierDesign.UI_Tekrar\bin\Debug\KatmanliMimari_NtierDesign.DataLayer_Tekrar.dll
+C:\Users\alica\source\repos\KatmanliMimari_NtierDesign_Tekrar\KatmanliMimari_NtierDesign.UI_Tekrar\bin\Debug\KatmanliMimari_NtierDesign.DataLayer_Tekrar.pdb
+C:\Users\alica\source\repos\KatmanliMimari_NtierDesign_Tekrar\KatmanliMimari_NtierDesign.UI_Tekrar\obj\Debug\KatmanliMimari_NtierDesign.UI_Tekrar.exe.config
+C:\Users\alica\Desktop\git huba yüklenenler\Stock-Management-Desktop\KatmanliMimari_NtierDesign.UI_Tekrar\bin\Debug\KatmanliMimari_NtierDesign.UI_Tekrar.exe.config
+C:\Users\alica\Desktop\git huba yüklenenler\Stock-Management-Desktop\KatmanliMimari_NtierDesign.UI_Tekrar\bin\Debug\KatmanliMimari_NtierDesign.UI_Tekrar.exe
+C:\Users\alica\Desktop\git huba yüklenenler\Stock-Management-Desktop\KatmanliMimari_NtierDesign.UI_Tekrar\bin\Debug\KatmanliMimari_NtierDesign.UI_Tekrar.pdb
+C:\Users\alica\Desktop\git huba yüklenenler\Stock-Management-Desktop\KatmanliMimari_NtierDesign.UI_Tekrar\bin\Debug\KatmanliMimari_NtierDesign.BusinessLayer_Tekrar.dll
+C:\Users\alica\Desktop\git huba yüklenenler\Stock-Management-Desktop\KatmanliMimari_NtierDesign.UI_Tekrar\bin\Debug\KatmanliMimari_NtierDesign.DataLayer_Tekrar.dll
+C:\Users\alica\Desktop\git huba yüklenenler\Stock-Management-Desktop\KatmanliMimari_NtierDesign.UI_Tekrar\bin\Debug\KatmanliMimari_NtierDesign.TypeLayer_Tekrar.dll
+C:\Users\alica\Desktop\git huba yüklenenler\Stock-Management-Desktop\KatmanliMimari_NtierDesign.UI_Tekrar\bin\Debug\KatmanliMimari_NtierDesign.BusinessLayer_Tekrar.pdb
+C:\Users\alica\Desktop\git huba yüklenenler\Stock-Management-Desktop\KatmanliMimari_NtierDesign.UI_Tekrar\bin\Debug\KatmanliMimari_NtierDesign.DataLayer_Tekrar.pdb
+C:\Users\alica\Desktop\git huba yüklenenler\Stock-Management-Desktop\KatmanliMimari_NtierDesign.UI_Tekrar\bin\Debug\KatmanliMimari_NtierDesign.TypeLayer_Tekrar.pdb
+C:\Users\alica\Desktop\git huba yüklenenler\Stock-Management-Desktop\KatmanliMimari_NtierDesign.UI_Tekrar\bin\Debug\Common_Project_Tekrar.pdb
+C:\Users\alica\Desktop\git huba yüklenenler\Stock-Management-Desktop\KatmanliMimari_NtierDesign.UI_Tekrar\obj\Debug\KatmanliMimari_NtierDesign.UI_Tekrar.csproj.AssemblyReference.cache
+C:\Users\alica\Desktop\git huba yüklenenler\Stock-Management-Desktop\KatmanliMimari_NtierDesign.UI_Tekrar\obj\Debug\KatmanliMimari_NtierDesign.UI_Tekrar.exe.config
+C:\Users\alica\Desktop\git huba yüklenenler\Stock-Management-Desktop\KatmanliMimari_NtierDesign.UI_Tekrar\obj\Debug\KatmanliMimari_NtierDesign.UI_Tekrar.Forms.Category.FrmCategoryCreate.resources
+C:\Users\alica\Desktop\git huba yüklenenler\Stock-Management-Desktop\KatmanliMimari_NtierDesign.UI_Tekrar\obj\Debug\KatmanliMimari_NtierDesign.UI_Tekrar.Forms.Category.FrmCategory_RUD.resources
+C:\Users\alica\Desktop\git huba yüklenenler\Stock-Management-Desktop\KatmanliMimari_NtierDesign.UI_Tekrar\obj\Debug\KatmanliMimari_NtierDesign.UI_Tekrar.Forms.Employee.FrmEmployeeCreate.resources
+C:\Users\alica\Desktop\git huba yüklenenler\Stock-Management-Desktop\KatmanliMimari_NtierDesign.UI_Tekrar\obj\Debug\KatmanliMimari_NtierDesign.UI_Tekrar.Forms.Employee.FrmEmployee_RUD.resources
+C:\Users\alica\Desktop\git huba yüklenenler\Stock-Management-Desktop\KatmanliMimari_NtierDesign.UI_Tekrar\obj\Debug\KatmanliMimari_NtierDesign.UI_Tekrar.Forms.FrmMenus.resources
+C:\Users\alica\Desktop\git huba yüklenenler\Stock-Management-Desktop\KatmanliMimari_NtierDesign.UI_Tekrar\obj\Debug\KatmanliMimari_NtierDesign.UI_Tekrar.Forms.Order.FrmOrderCreate.resources
+C:\Users\alica\Desktop\git huba yüklenenler\Stock-Management-Desktop\KatmanliMimari_NtierDesign.UI_Tekrar\obj\Debug\KatmanliMimari_NtierDesign.UI_Tekrar.Forms.Order.FrmOrder_RUD.resources
+C:\Users\alica\Desktop\git huba yüklenenler\Stock-Management-Desktop\KatmanliMimari_NtierDesign.UI_Tekrar\obj\Debug\KatmanliMimari_NtierDesign.UI_Tekrar.Forms.Product.FrmProductCreate.resources
+C:\Users\alica\Desktop\git huba yüklenenler\Stock-Management-Desktop\KatmanliMimari_NtierDesign.UI_Tekrar\obj\Debug\KatmanliMimari_NtierDesign.UI_Tekrar.Forms.Product.FrmProductDetails.resources
+C:\Users\alica\Desktop\git huba yüklenenler\Stock-Management-Desktop\KatmanliMimari_NtierDesign.UI_Tekrar\obj\Debug\KatmanliMimari_NtierDesign.UI_Tekrar.Forms.Product.FrmProduct_RUD.resources
+C:\Users\alica\Desktop\git huba yüklenenler\Stock-Management-Desktop\KatmanliMimari_NtierDesign.UI_Tekrar\obj\Debug\KatmanliMimari_NtierDesign.UI_Tekrar.Forms.Supplier.FrmSupplierCreate.resources
+C:\Users\alica\Desktop\git huba yüklenenler\Stock-Management-Desktop\KatmanliMimari_NtierDesign.UI_Tekrar\obj\Debug\KatmanliMimari_NtierDesign.UI_Tekrar.Forms.Supplier.FrmSupplier_RUD.resources
+C:\Users\alica\Desktop\git huba yüklenenler\Stock-Management-Desktop\KatmanliMimari_NtierDesign.UI_Tekrar\obj\Debug\KatmanliMimari_NtierDesign.UI_Tekrar.Properties.Resources.resources
+C:\Users\alica\Desktop\git huba yüklenenler\Stock-Management-Desktop\KatmanliMimari_NtierDesign.UI_Tekrar\obj\Debug\KatmanliMimari_NtierDesign.UI_Tekrar.csproj.GenerateResource.cache
+C:\Users\alica\Desktop\git huba yüklenenler\Stock-Management-Desktop\KatmanliMimari_NtierDesign.UI_Tekrar\obj\Debug\KatmanliMimari_NtierDesign.UI_Tekrar.csproj.CoreCompileInputs.cache
+C:\Users\alica\Desktop\git huba yüklenenler\Stock-Management-Desktop\KatmanliMimari_NtierDesign.UI_Tekrar\obj\Debug\Katmanli.5665D9FB.Up2Date
+C:\Users\alica\Desktop\git huba yüklenenler\Stock-Management-Desktop\KatmanliMimari_NtierDesign.UI_Tekrar\obj\Debug\KatmanliMimari_NtierDesign.UI_Tekrar.exe
+C:\Users\alica\Desktop\git huba yüklenenler\Stock-Management-Desktop\KatmanliMimari_NtierDesign.UI_Tekrar\obj\Debug\KatmanliMimari_NtierDesign.UI_Tekrar.pdb

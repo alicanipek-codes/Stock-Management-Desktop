@@ -1,0 +1,124 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\alica\\source\\repos\\KatmanliMimari_NtierDesign_Tekrar\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D994FB-C818-4924-A540-4A8BEB81A4E3}|KatmanliMimari_NtierDesign.BusinessLayer_Tekrar\\KatmanliMimari_NtierDesign.BusinessLayer_Tekrar.csproj|c:\\users\\alica\\source\\repos\\katmanlimimari_ntierdesign_tekrar\\katmanlimimari_ntierdesign.businesslayer_tekrar\\cls_employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2D994FB-C818-4924-A540-4A8BEB81A4E3}|KatmanliMimari_NtierDesign.BusinessLayer_Tekrar\\KatmanliMimari_NtierDesign.BusinessLayer_Tekrar.csproj|solutionrelative:katmanlimimari_ntierdesign.businesslayer_tekrar\\cls_employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D994FB-C818-4924-A540-4A8BEB81A4E3}|KatmanliMimari_NtierDesign.BusinessLayer_Tekrar\\KatmanliMimari_NtierDesign.BusinessLayer_Tekrar.csproj|C:\\Users\\alica\\source\\repos\\KatmanliMimari_NtierDesign_Tekrar\\katmanlimimari_ntierdesign.businesslayer_tekrar\\cls_category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2D994FB-C818-4924-A540-4A8BEB81A4E3}|KatmanliMimari_NtierDesign.BusinessLayer_Tekrar\\KatmanliMimari_NtierDesign.BusinessLayer_Tekrar.csproj|solutionrelative:katmanlimimari_ntierdesign.businesslayer_tekrar\\cls_category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D994FB-C818-4924-A540-4A8BEB81A4E3}|KatmanliMimari_NtierDesign.BusinessLayer_Tekrar\\KatmanliMimari_NtierDesign.BusinessLayer_Tekrar.csproj|C:\\Users\\alica\\source\\repos\\KatmanliMimari_NtierDesign_Tekrar\\katmanlimimari_ntierdesign.businesslayer_tekrar\\cls_product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2D994FB-C818-4924-A540-4A8BEB81A4E3}|KatmanliMimari_NtierDesign.BusinessLayer_Tekrar\\KatmanliMimari_NtierDesign.BusinessLayer_Tekrar.csproj|solutionrelative:katmanlimimari_ntierdesign.businesslayer_tekrar\\cls_product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06247EC7-DCBA-4A54-88D1-B664D0815E74}|KatmanliMimari_NtierDesign.UI_Tekrar\\KatmanliMimari_NtierDesign.UI_Tekrar.csproj|C:\\Users\\alica\\source\\repos\\KatmanliMimari_NtierDesign_Tekrar\\katmanlimimari_ntierdesign.ui_tekrar\\forms\\order\\frmordercreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06247EC7-DCBA-4A54-88D1-B664D0815E74}|KatmanliMimari_NtierDesign.UI_Tekrar\\KatmanliMimari_NtierDesign.UI_Tekrar.csproj|solutionrelative:katmanlimimari_ntierdesign.ui_tekrar\\forms\\order\\frmordercreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06247EC7-DCBA-4A54-88D1-B664D0815E74}|KatmanliMimari_NtierDesign.UI_Tekrar\\KatmanliMimari_NtierDesign.UI_Tekrar.csproj|C:\\Users\\alica\\source\\repos\\KatmanliMimari_NtierDesign_Tekrar\\katmanlimimari_ntierdesign.ui_tekrar\\forms\\order\\frmorder_rud.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06247EC7-DCBA-4A54-88D1-B664D0815E74}|KatmanliMimari_NtierDesign.UI_Tekrar\\KatmanliMimari_NtierDesign.UI_Tekrar.csproj|solutionrelative:katmanlimimari_ntierdesign.ui_tekrar\\forms\\order\\frmorder_rud.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06247EC7-DCBA-4A54-88D1-B664D0815E74}|KatmanliMimari_NtierDesign.UI_Tekrar\\KatmanliMimari_NtierDesign.UI_Tekrar.csproj|C:\\Users\\alica\\source\\repos\\KatmanliMimari_NtierDesign_Tekrar\\katmanlimimari_ntierdesign.ui_tekrar\\forms\\order\\frmordercreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{06247EC7-DCBA-4A54-88D1-B664D0815E74}|KatmanliMimari_NtierDesign.UI_Tekrar\\KatmanliMimari_NtierDesign.UI_Tekrar.csproj|solutionrelative:katmanlimimari_ntierdesign.ui_tekrar\\forms\\order\\frmordercreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Cls_Product.cs",
+              "DocumentMoniker": "C:\\Users\\alica\\source\\repos\\KatmanliMimari_NtierDesign_Tekrar\\KatmanliMimari_NtierDesign.BusinessLayer_Tekrar\\Cls_Product.cs",
+              "RelativeDocumentMoniker": "KatmanliMimari_NtierDesign.BusinessLayer_Tekrar\\Cls_Product.cs",
+              "ToolTip": "C:\\Users\\alica\\source\\repos\\KatmanliMimari_NtierDesign_Tekrar\\KatmanliMimari_NtierDesign.BusinessLayer_Tekrar\\Cls_Product.cs",
+              "RelativeToolTip": "KatmanliMimari_NtierDesign.BusinessLayer_Tekrar\\Cls_Product.cs",
+              "ViewState": "AgIAAHQAAAAAAAAAAAAuwOYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T16:32:21.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Cls_Employee.cs",
+              "DocumentMoniker": "C:\\Users\\alica\\source\\repos\\KatmanliMimari_NtierDesign_Tekrar\\KatmanliMimari_NtierDesign.BusinessLayer_Tekrar\\Cls_Employee.cs",
+              "RelativeDocumentMoniker": "KatmanliMimari_NtierDesign.BusinessLayer_Tekrar\\Cls_Employee.cs",
+              "ToolTip": "C:\\Users\\alica\\source\\repos\\KatmanliMimari_NtierDesign_Tekrar\\KatmanliMimari_NtierDesign.BusinessLayer_Tekrar\\Cls_Employee.cs",
+              "RelativeToolTip": "KatmanliMimari_NtierDesign.BusinessLayer_Tekrar\\Cls_Employee.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAAwIgAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T16:04:48.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Cls_Category.cs",
+              "DocumentMoniker": "C:\\Users\\alica\\source\\repos\\KatmanliMimari_NtierDesign_Tekrar\\KatmanliMimari_NtierDesign.BusinessLayer_Tekrar\\Cls_Category.cs",
+              "RelativeDocumentMoniker": "KatmanliMimari_NtierDesign.BusinessLayer_Tekrar\\Cls_Category.cs",
+              "ToolTip": "C:\\Users\\alica\\source\\repos\\KatmanliMimari_NtierDesign_Tekrar\\KatmanliMimari_NtierDesign.BusinessLayer_Tekrar\\Cls_Category.cs",
+              "RelativeToolTip": "KatmanliMimari_NtierDesign.BusinessLayer_Tekrar\\Cls_Category.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T15:31:27.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrmOrderCreate.cs",
+              "DocumentMoniker": "C:\\Users\\alica\\source\\repos\\KatmanliMimari_NtierDesign_Tekrar\\KatmanliMimari_NtierDesign.UI_Tekrar\\Forms\\Order\\FrmOrderCreate.cs",
+              "RelativeDocumentMoniker": "KatmanliMimari_NtierDesign.UI_Tekrar\\Forms\\Order\\FrmOrderCreate.cs",
+              "ToolTip": "C:\\Users\\alica\\source\\repos\\KatmanliMimari_NtierDesign_Tekrar\\KatmanliMimari_NtierDesign.UI_Tekrar\\Forms\\Order\\FrmOrderCreate.cs",
+              "RelativeToolTip": "KatmanliMimari_NtierDesign.UI_Tekrar\\Forms\\Order\\FrmOrderCreate.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAA8wC0AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T15:58:54.383Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FrmOrder_RUD.cs",
+              "DocumentMoniker": "C:\\Users\\alica\\source\\repos\\KatmanliMimari_NtierDesign_Tekrar\\KatmanliMimari_NtierDesign.UI_Tekrar\\Forms\\Order\\FrmOrder_RUD.cs",
+              "RelativeDocumentMoniker": "KatmanliMimari_NtierDesign.UI_Tekrar\\Forms\\Order\\FrmOrder_RUD.cs",
+              "ToolTip": "C:\\Users\\alica\\source\\repos\\KatmanliMimari_NtierDesign_Tekrar\\KatmanliMimari_NtierDesign.UI_Tekrar\\Forms\\Order\\FrmOrder_RUD.cs",
+              "RelativeToolTip": "KatmanliMimari_NtierDesign.UI_Tekrar\\Forms\\Order\\FrmOrder_RUD.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAowC4AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T15:34:56.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FrmOrderCreate.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\alica\\source\\repos\\KatmanliMimari_NtierDesign_Tekrar\\KatmanliMimari_NtierDesign.UI_Tekrar\\Forms\\Order\\FrmOrderCreate.cs",
+              "RelativeDocumentMoniker": "KatmanliMimari_NtierDesign.UI_Tekrar\\Forms\\Order\\FrmOrderCreate.cs",
+              "ToolTip": "C:\\Users\\alica\\source\\repos\\KatmanliMimari_NtierDesign_Tekrar\\KatmanliMimari_NtierDesign.UI_Tekrar\\Forms\\Order\\FrmOrderCreate.cs [Design]",
+              "RelativeToolTip": "KatmanliMimari_NtierDesign.UI_Tekrar\\Forms\\Order\\FrmOrderCreate.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T15:15:20.282Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

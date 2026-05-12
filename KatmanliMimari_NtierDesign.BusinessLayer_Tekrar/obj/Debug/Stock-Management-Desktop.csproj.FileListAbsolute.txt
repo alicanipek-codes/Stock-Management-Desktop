@@ -1,0 +1,18 @@
+C:\Users\alica\source\repos\KatmanliMimari_NtierDesign_Tekrar\KatmanliMimari_NtierDesign.BusinessLayer_Tekrar\bin\Debug\KatmanliMimari_NtierDesign.BusinessLayer_Tekrar.dll
+C:\Users\alica\source\repos\KatmanliMimari_NtierDesign_Tekrar\KatmanliMimari_NtierDesign.BusinessLayer_Tekrar\bin\Debug\KatmanliMimari_NtierDesign.BusinessLayer_Tekrar.pdb
+C:\Users\alica\source\repos\KatmanliMimari_NtierDesign_Tekrar\KatmanliMimari_NtierDesign.BusinessLayer_Tekrar\obj\Debug\KatmanliMimari_NtierDesign.BusinessLayer_Tekrar.csproj.AssemblyReference.cache
+C:\Users\alica\source\repos\KatmanliMimari_NtierDesign_Tekrar\KatmanliMimari_NtierDesign.BusinessLayer_Tekrar\obj\Debug\KatmanliMimari_NtierDesign.BusinessLayer_Tekrar.csproj.CoreCompileInputs.cache
+C:\Users\alica\source\repos\KatmanliMimari_NtierDesign_Tekrar\KatmanliMimari_NtierDesign.BusinessLayer_Tekrar\obj\Debug\KatmanliMimari_NtierDesign.BusinessLayer_Tekrar.dll
+C:\Users\alica\source\repos\KatmanliMimari_NtierDesign_Tekrar\KatmanliMimari_NtierDesign.BusinessLayer_Tekrar\obj\Debug\KatmanliMimari_NtierDesign.BusinessLayer_Tekrar.pdb
+C:\Users\alica\source\repos\KatmanliMimari_NtierDesign_Tekrar\KatmanliMimari_NtierDesign.BusinessLayer_Tekrar\bin\Debug\KatmanliMimari_NtierDesign.DataLayer_Tekrar.dll
+C:\Users\alica\source\repos\KatmanliMimari_NtierDesign_Tekrar\KatmanliMimari_NtierDesign.BusinessLayer_Tekrar\bin\Debug\KatmanliMimari_NtierDesign.DataLayer_Tekrar.pdb
+C:\Users\alica\source\repos\KatmanliMimari_NtierDesign_Tekrar\KatmanliMimari_NtierDesign.BusinessLayer_Tekrar\obj\Debug\Katmanli.650A9002.Up2Date
+C:\Users\alica\Desktop\git huba yüklenenler\Stock-Management-Desktop\KatmanliMimari_NtierDesign.BusinessLayer_Tekrar\bin\Debug\KatmanliMimari_NtierDesign.BusinessLayer_Tekrar.dll
+C:\Users\alica\Desktop\git huba yüklenenler\Stock-Management-Desktop\KatmanliMimari_NtierDesign.BusinessLayer_Tekrar\bin\Debug\KatmanliMimari_NtierDesign.BusinessLayer_Tekrar.pdb
+C:\Users\alica\Desktop\git huba yüklenenler\Stock-Management-Desktop\KatmanliMimari_NtierDesign.BusinessLayer_Tekrar\bin\Debug\KatmanliMimari_NtierDesign.DataLayer_Tekrar.dll
+C:\Users\alica\Desktop\git huba yüklenenler\Stock-Management-Desktop\KatmanliMimari_NtierDesign.BusinessLayer_Tekrar\bin\Debug\KatmanliMimari_NtierDesign.DataLayer_Tekrar.pdb
+C:\Users\alica\Desktop\git huba yüklenenler\Stock-Management-Desktop\KatmanliMimari_NtierDesign.BusinessLayer_Tekrar\obj\Debug\KatmanliMimari_NtierDesign.BusinessLayer_Tekrar.csproj.AssemblyReference.cache
+C:\Users\alica\Desktop\git huba yüklenenler\Stock-Management-Desktop\KatmanliMimari_NtierDesign.BusinessLayer_Tekrar\obj\Debug\KatmanliMimari_NtierDesign.BusinessLayer_Tekrar.csproj.CoreCompileInputs.cache
+C:\Users\alica\Desktop\git huba yüklenenler\Stock-Management-Desktop\KatmanliMimari_NtierDesign.BusinessLayer_Tekrar\obj\Debug\Katmanli.650A9002.Up2Date
+C:\Users\alica\Desktop\git huba yüklenenler\Stock-Management-Desktop\KatmanliMimari_NtierDesign.BusinessLayer_Tekrar\obj\Debug\KatmanliMimari_NtierDesign.BusinessLayer_Tekrar.dll
+C:\Users\alica\Desktop\git huba yüklenenler\Stock-Management-Desktop\KatmanliMimari_NtierDesign.BusinessLayer_Tekrar\obj\Debug\KatmanliMimari_NtierDesign.BusinessLayer_Tekrar.pdb

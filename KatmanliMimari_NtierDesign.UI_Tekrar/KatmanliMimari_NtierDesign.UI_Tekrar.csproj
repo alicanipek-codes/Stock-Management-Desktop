@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{06247EC7-DCBA-4A54-88D1-B664D0815E74}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>KatmanliMimari_NtierDesign.UI_Tekrar</RootNamespace>
+    <AssemblyName>KatmanliMimari_NtierDesign.UI_Tekrar</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Common_Project_Tekrar">
+      <HintPath>..\..\Common_Project_Tekrar\Common_Project_Tekrar\bin\Debug\Common_Project_Tekrar.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Forms\Category\FrmCategoryCreate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Category\FrmCategoryCreate.Designer.cs">
+      <DependentUpon>FrmCategoryCreate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Category\FrmCategory_RUD.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Category\FrmCategory_RUD.Designer.cs">
+      <DependentUpon>FrmCategory_RUD.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Employee\FrmEmployeeCreate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Employee\FrmEmployeeCreate.Designer.cs">
+      <DependentUpon>FrmEmployeeCreate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Employee\FrmEmployee_RUD.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Employee\FrmEmployee_RUD.Designer.cs">
+      <DependentUpon>FrmEmployee_RUD.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\FrmMenus.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\FrmMenus.Designer.cs">
+      <DependentUpon>FrmMenus.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Order\FrmOrderCreate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Order\FrmOrderCreate.Designer.cs">
+      <DependentUpon>FrmOrderCreate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Order\FrmOrder_RUD.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Order\FrmOrder_RUD.Designer.cs">
+      <DependentUpon>FrmOrder_RUD.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Product\FrmProductCreate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Product\FrmProductCreate.Designer.cs">
+      <DependentUpon>FrmProductCreate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Product\FrmProductDetails.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Product\FrmProductDetails.Designer.cs">
+      <DependentUpon>FrmProductDetails.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Product\FrmProduct_RUD.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Product\FrmProduct_RUD.Designer.cs">
+      <DependentUpon>FrmProduct_RUD.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Supplier\FrmSupplierCreate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Supplier\FrmSupplierCreate.Designer.cs">
+      <DependentUpon>FrmSupplierCreate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Supplier\FrmSupplier_RUD.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Supplier\FrmSupplier_RUD.Designer.cs">
+      <DependentUpon>FrmSupplier_RUD.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Forms\Category\FrmCategoryCreate.resx">
+      <DependentUpon>FrmCategoryCreate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Category\FrmCategory_RUD.resx">
+      <DependentUpon>FrmCategory_RUD.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Employee\FrmEmployeeCreate.resx">
+      <DependentUpon>FrmEmployeeCreate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Employee\FrmEmployee_RUD.resx">
+      <DependentUpon>FrmEmployee_RUD.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\FrmMenus.resx">
+      <DependentUpon>FrmMenus.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Order\FrmOrderCreate.resx">
+      <DependentUpon>FrmOrderCreate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Order\FrmOrder_RUD.resx">
+      <DependentUpon>FrmOrder_RUD.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Product\FrmProductCreate.resx">
+      <DependentUpon>FrmProductCreate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Product\FrmProductDetails.resx">
+      <DependentUpon>FrmProductDetails.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Product\FrmProduct_RUD.resx">
+      <DependentUpon>FrmProduct_RUD.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Supplier\FrmSupplierCreate.resx">
+      <DependentUpon>FrmSupplierCreate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Supplier\FrmSupplier_RUD.resx">
+      <DependentUpon>FrmSupplier_RUD.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\KatmanliMimari_NtierDesign.BusinessLayer_Tekrar\KatmanliMimari_NtierDesign.BusinessLayer_Tekrar.csproj">
+      <Project>{d2d994fb-c818-4924-a540-4a8beb81a4e3}</Project>
+      <Name>KatmanliMimari_NtierDesign.BusinessLayer_Tekrar</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\KatmanliMimari_NtierDesign.DataLayer_Tekrar\KatmanliMimari_NtierDesign.DataLayer_Tekrar.csproj">
+      <Project>{a1fd020f-f3fd-4b83-9d10-bf8e410482e5}</Project>
+      <Name>KatmanliMimari_NtierDesign.DataLayer_Tekrar</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\KatmanliMimari_NtierDesign.TypeLayer_Tekrar\KatmanliMimari_NtierDesign.TypeLayer_Tekrar.csproj">
+      <Project>{f6639473-d6f5-4bab-9f5f-16920c9c93b0}</Project>
+      <Name>KatmanliMimari_NtierDesign.TypeLayer_Tekrar</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
